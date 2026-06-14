@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+html, body, #root {
+  background-color: #0C0C0C;
+  font-family: 'Kanit', sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: #D7E2EA;
+  overflow-x: clip;
+}
+
+*, ::before, ::after {
+  box-sizing: border-box;
+}
+
+/* Custom CSS class as requested */
+.hero-heading {
+  background: linear-gradient(180deg, #646973 0%, #BBCCD7 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Smooth scroll styling */
+html {
+  scroll-behavior: smooth;
+}
